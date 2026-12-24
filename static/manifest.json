@@ -1,0 +1,16 @@
+{
+  "name": "Bijli Buddy",
+  "short_name": "BijliBuddy",
+  "description": "Clean dual-theme home power schedule, bill slab estimator, ranked savings, and Gemini bill reader.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F7FA",
+  "theme_color": "#0D9488",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
